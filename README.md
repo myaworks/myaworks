@@ -8,7 +8,7 @@ Building native macOS apps (Swift/SwiftUI) and zero-cost self-hosted automations
 
 | Project | Description |
 |---|---|
-| **goldtv** | 24/7 YouTube live channel streaming real-time gold & currency prices — Python + ffmpeg + systemd on Oracle Always Free, $0/month |
+| **goldtv** | 24/7 live gold & currency dashboard and TV kiosk PWA — Python fetcher on Oracle Always Free + Cloudflare Workers & D1, $0/month ([live](https://goldtv.myaworks.workers.dev)) |
 | **UPnPlay** | macOS UPnP/DLNA control point (Swift + SwiftUI) |
 | **UPNPStreamer** | UPnP audio streaming utility (Swift) |
 | **LMSstatus** | Play/pause status of Logitech Media Server — works with piCorePlayer ([public](https://github.com/myaworks/LMSstatus)) |
